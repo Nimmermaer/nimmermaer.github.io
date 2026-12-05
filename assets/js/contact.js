@@ -98,30 +98,32 @@
     }
   }
 
-  document.addEventListener("click", function (event) {
-    var el = event.target.closest("[data-email], [data-vcard], [data-share]");
-    if (!el) {
-      return;
-    }
-
-    if (el.hasAttribute("data-vcard")) {
-      event.preventDefault();
-      var slug = (contact.name || "kontakt").toLowerCase().replace(/[^a-z0-9]+/g, "-");
-      download(slug + ".vcf", buildVcard());
-      return;
-    }
-
-    if (el.hasAttribute("data-share")) {
-      event.preventDefault();
-      share(el);
-      return;
-    }
-
-    // E-Mail: beim ersten Klick Adresse sichtbar machen und Mailprogramm öffnen
-    event.preventDefault();
+  function openEmail(el) {
+    // Beim ersten Klick Adresse sichtbar machen und Mailprogramm öffnen
     var address = email();
     el.href = "mailto:" + address;
     el.textContent = address;
     window.location.href = el.href;
+  }
+
+  function saveVcard() {
+    var slug = (contact.name || "kontakt").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    download(slug + ".vcf", buildVcard());
+  }
+
+  // Jede Aktion ist explizit registriert; unbekannte Werte werden ignoriert
+  var actions = {
+    email: openEmail,
+    vcard: saveVcard,
+    share: share
+  };
+
+  document.addEventListener("click", function (event) {
+    var el = event.target.closest("[data-action]");
+    if (!el || !Object.prototype.hasOwnProperty.call(actions, el.dataset.action)) {
+      return;
+    }
+    event.preventDefault();
+    actions[el.dataset.action](el);
   });
 })();
