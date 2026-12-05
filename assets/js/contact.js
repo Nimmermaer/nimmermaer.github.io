@@ -37,16 +37,20 @@
     return result;
   }
 
-  function emailFrom(el) {
-    return decode(el.dataset.mailtoToken, el.dataset.mailtoVector);
+  // Kontaktdaten stehen einmal als JSON im Dokument (_includes/contact-data.html)
+  var source = document.getElementById("contact-data");
+  var contact = source ? JSON.parse(source.textContent) : {};
+
+  function email() {
+    return decode(contact.emailToken, contact.emailVector);
   }
 
   function vcardEscape(value) {
     return String(value || "").replace(/\\/g, "\\\\").replace(/[,;]/g, "\\$&");
   }
 
-  function buildVcard(el) {
-    var name = el.dataset.name || "";
+  function buildVcard() {
+    var name = contact.name || "";
     var parts = name.split(" ");
     var family = parts.length > 1 ? parts.pop() : "";
     var given = parts.join(" ");
@@ -55,12 +59,12 @@
       "VERSION:3.0",
       "N:" + vcardEscape(family) + ";" + vcardEscape(given) + ";;;",
       "FN:" + vcardEscape(name),
-      "TITLE:" + vcardEscape(el.dataset.title),
-      "EMAIL;TYPE=INTERNET:" + emailFrom(el),
-      "URL:" + el.dataset.url
+      "TITLE:" + vcardEscape(contact.title),
+      "EMAIL;TYPE=INTERNET:" + email(),
+      "URL:" + contact.url
     ];
-    if (el.dataset.linkedin) {
-      lines.push("X-SOCIALPROFILE;TYPE=linkedin:" + el.dataset.linkedin);
+    if (contact.linkedin) {
+      lines.push("X-SOCIALPROFILE;TYPE=linkedin:" + contact.linkedin);
     }
     lines.push("END:VCARD");
     return lines.join("\r\n") + "\r\n";
@@ -99,15 +103,15 @@
   }
 
   document.addEventListener("click", function (event) {
-    var el = event.target.closest("a[data-mailto-token], [data-vcard], [data-share]");
+    var el = event.target.closest("[data-email], [data-vcard], [data-share]");
     if (!el) {
       return;
     }
 
     if (el.hasAttribute("data-vcard")) {
       event.preventDefault();
-      var slug = (el.dataset.name || "kontakt").toLowerCase().replace(/[^a-z0-9]+/g, "-");
-      download(slug + ".vcf", buildVcard(el));
+      var slug = (contact.name || "kontakt").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+      download(slug + ".vcf", buildVcard());
       return;
     }
 
@@ -119,7 +123,7 @@
 
     // E-Mail: beim ersten Klick Adresse sichtbar machen und Mailprogramm öffnen
     event.preventDefault();
-    var address = emailFrom(el);
+    var address = email();
     el.href = "mailto:" + address;
     el.textContent = address;
     window.location.href = el.href;

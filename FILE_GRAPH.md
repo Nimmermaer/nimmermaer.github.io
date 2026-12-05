@@ -14,6 +14,7 @@ flowchart TB
     PageL["page.html\nUnterseiten"]
     Head["head.html\nnoindex, SEO-Tags, CSS, JS"]
     Contact["contact-links.html\nE-Mail, vCard, LinkedIn, Teilen"]
+    Data["contact-data.html\nKontaktdaten als JSON"]
   end
 
   subgraph Assets["assets/"]
@@ -33,7 +34,9 @@ flowchart TB
   Head --> Css
   Head --> Js
   Config -->|steuert| HomeL
-  Config -->|steuert| Contact
+  Config -->|steuert| Data
+  Contact --> Data
+  Js -->|liest| Data
   Workflow -->|baut| Default
 ```
 

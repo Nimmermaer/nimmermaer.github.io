@@ -1,0 +1,10 @@
+<script type="application/json" id="contact-data">
+{
+  "name": {{ site.author | jsonify }},
+  "title": {{ site.tagline | jsonify }},
+  "url": {{ site.url | append: site.baseurl | append: '/' | jsonify }},
+  "linkedin": {{ site.linkedin_url | jsonify }},
+  "emailToken": {{ site.contact_email_token | jsonify }},
+  "emailVector": {{ site.contact_email_vector | jsonify }}
+}
+</script>
