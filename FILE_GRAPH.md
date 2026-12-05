@@ -14,6 +14,7 @@ flowchart TB
     PageL["page.html\nUnterseiten"]
     Head["head.html\nnoindex, SEO-Tags, CSS, JS"]
     Contact["contact-links.html\nE-Mail, vCard, LinkedIn, Teilen"]
+    Mark["mark.html\nSignet, einmalige Animation"]
     Data["contact-data.html\nKontaktdaten als JSON"]
   end
 
@@ -31,6 +32,7 @@ flowchart TB
   PageL --> Default
   Default --> Head
   HomeL --> Contact
+  HomeL --> Mark
   Head --> Css
   Head --> Js
   Config -->|steuert| HomeL

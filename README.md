@@ -13,6 +13,7 @@ Persönliche Vita-Seite von Michael Blunck. Jekyll ohne Theme, eigenes Layout, k
 | `_layouts/default.html` | HTML-Gerüst und Fußzeile |
 | `_includes/head.html` | Meta-Tags, `noindex`, SEO-Tags für Linkvorschauen |
 | `_includes/contact-links.html` | Buttons: E-Mail, Kontakt speichern (vCard), LinkedIn, Teilen |
+| `_includes/mark.html` | Signet: Fundament, Aufbau, Neugier (Kupferpunkt), Teilen (Welle) |
 | `_includes/contact-data.html` | Kontaktdaten einmal als JSON für `contact.js` |
 | `assets/css/site.css` | Gesamtes Styling inkl. Dark Mode und Druckansicht |
 | `assets/js/contact.js` | E-Mail-Entschlüsselung, vCard-Erzeugung, Teilen |
