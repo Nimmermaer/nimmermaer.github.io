@@ -17,6 +17,22 @@ Persönliche Vita-Seite von Michael Blunck. Jekyll ohne Theme, eigenes Layout, k
 | `assets/css/site.css` | Gesamtes Styling inkl. Dark Mode und Druckansicht |
 | `assets/js/contact.js` | E-Mail-Entschlüsselung, vCard-Erzeugung, Teilen |
 
+## Eine Station im Lebenslauf
+
+Das Layout erkennt Stationen an ihrer Form in `index.md`. Diese Reihenfolge muss eingehalten werden, sonst greift das Styling für die Zeile mit Firma und Zeitraum nicht (`.resume-main h3 + p` in `site.css`):
+
+```md
+### Position
+**Firma, Ort** | *Monat Jahr – Monat Jahr*
+- **Schwerpunkt:** Beschreibung
+```
+
+1. Überschrift `###` mit der Position
+2. direkt darunter eine Zeile: Firma fett, Zeitraum kursiv
+3. danach die Aufzählung
+
+In der Seitenleiste gilt: Kategorie als fette Zeile (`**Backend-Architektur**`), direkt darunter die Liste.
+
 ## Neue Seite anlegen
 
 Markdown-Datei im Root anlegen, z. B. `impressum.md`. Das Layout `page` ist Standard und muss nicht angegeben werden:

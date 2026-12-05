@@ -55,6 +55,8 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 
 ## Berufserfahrung
 
+{% comment %}Form jeder Station: ### Position / **Firma** | *Zeitraum* / Aufzählung. Siehe README.{% endcomment %}
+
 ### TYPO3 Fullstack Entwickler
 **Schaffrath Digital** | *Oktober 2025 – Heute*
 - **Greenfield-Projekte:** Eigenverantwortliche architektonische Konzeption und Implementierung von TYPO3-Neuprojekten. Fokus auf hochperformante Datenhaltung und Editorial UX.
