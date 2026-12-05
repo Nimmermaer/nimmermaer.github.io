@@ -1,71 +1,39 @@
 # nimmermaer.github.io
 
-Persoenliche Portfolio- und Vita-Website von Michael Blunck auf Basis von Jekyll.
-Der aktuelle Aufbau ist als One-Pager ausgelegt: Die Startseite in `index.md` ist die zentrale Seite mit Profil, Berufserfahrung, Qualifikationen und Kontaktbereich.
+Persönliche Vita-Seite von Michael Blunck. Jekyll ohne Theme, eigenes Layout, keine externen Ressourcen (keine Webfonts, keine Skripte Dritter). Die Seite ist zum Teilen per Link oder NFC-Tag gedacht und per `noindex` von Suchmaschinen ausgeschlossen.
 
-## Projektbeschreibung
+## Aufbau
 
-- Statische Website mit Jekyll fuer GitHub Pages
-- Fokus auf Vita/Portfolio statt klassischem Blog
-- Kontaktbereich auf der Startseite mit bot-erschwerter Darstellung von E-Mail/Telefon
+| Pfad | Zweck |
+|---|---|
+| `index.md` | Inhalt der Startseite (Kurzprofil, Erfahrung, Kompetenzen) |
+| `_config.yml` | Name, Rolle, Ort, Kurztext, LinkedIn, E-Mail-Token |
+| `_layouts/home.html` | Startseite: Kopfbereich mit Kontakt-Aktionen |
+| `_layouts/page.html` | Unterseiten (Impressum, Projekte …) |
+| `_layouts/default.html` | HTML-Gerüst und Fußzeile |
+| `_includes/head.html` | Meta-Tags, `noindex`, SEO-Tags für Linkvorschauen |
+| `_includes/contact-links.html` | Buttons: E-Mail, Kontakt speichern (vCard), LinkedIn, Teilen |
+| `assets/css/site.css` | Gesamtes Styling inkl. Dark Mode und Druckansicht |
+| `assets/js/contact.js` | E-Mail-Entschlüsselung, vCard-Erzeugung, Teilen |
 
-## Aktuelles Jekyll-Theme
+## Neue Seite anlegen
 
-- Theme: `minima`
-- Skin: `dark`
-- Konfiguration in `_config.yml`
-
-## Neue Informationen anlegen
-
-### 1. Inhalte auf der Startseite ergaenzen
-
-Die Hauptinhalte liegen in `index.md`.
-
-- Profil, Erfahrung, Skills oder Qualifikationen: direkt in `index.md` ergaenzen
-- Kontaktcodes (E-Mail/Telefon): in `_config.yml` ueber
-	- `contact_email_codes`
-	- `contact_phone_codes`
-
-Hinweis: Die sichtbaren Kontaktlinks werden erst per Klick auf der Seite erzeugt.
-
-### 2. Neue statische Seite erstellen
-
-Wenn du z. B. eine eigene Seite fuer Projekte oder Impressum willst, lege eine neue Markdown-Datei im Projektroot an, z. B. `projekte.md`:
+Markdown-Datei im Root anlegen, z. B. `impressum.md`. Das Layout `page` ist Standard und muss nicht angegeben werden:
 
 ```md
 ---
-layout: page
-title: Projekte
-permalink: /projekte/
+title: Impressum
+permalink: /impressum/
 ---
 
-## Meine Projekte
-...
+Inhalt …
 ```
 
-Wenn die Seite in die Navigation soll, trage sie in `_config.yml` unter `header_pages` ein.
+Bearbeiten geht auch ohne lokale Umgebung: im Repo `.` drücken (github.dev) oder eine Datei auf github.com mit dem Stift-Symbol öffnen. Jeder Commit auf `main` baut die Seite neu.
 
-### 3. Neuen Blogbeitrag anlegen (optional)
+## E-Mail-Adresse ändern
 
-Auch wenn der Blog aktuell nicht im Fokus steht, kannst du weiterhin Posts anlegen unter `_posts/`.
-
-Dateiname:
-
-```text
-YYYY-MM-DD-titel.markdown
-```
-
-Beispiel:
-
-```md
----
-layout: post
-title: "Mein neuer Beitrag"
-date: 2026-06-20
----
-
-Inhalt...
-```
+Die Adresse steht nicht im Klartext im Repo. `contact_email_token` ist die Adresse, bei der jedes Zeichen um `contact_email_vector` Stellen verschoben ist (wie bei TYPO3s `spamProtectEmailAddresses`). Erst ein Klick auf „E-Mail“ oder „Kontakt speichern“ entschlüsselt sie im Browser.
 
 ## Lokale Entwicklung
 
@@ -74,4 +42,4 @@ bundle install
 bundle exec jekyll serve
 ```
 
-Danach ist die Seite lokal unter `http://localhost:4000` erreichbar.
+Danach unter `http://localhost:4000`.

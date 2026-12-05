@@ -1,83 +1,47 @@
 # File Graph
 
-Semantische Uebersicht des Repositories fuer schnelle Orientierung, Source-of-Truth-Findung und kleinere, zielgerichtete Aenderungen.
+Übersicht des Repositories für schnelle Orientierung. Bei jeder Änderung an der Dateistruktur mitpflegen.
 
 ```mermaid
 flowchart TB
-  Root["Repository: nimmermaer.github.io"]
+  Config["_config.yml\nSource of truth: Person, Links, E-Mail-Token"]
+  Home["index.md\nSource of truth: Vita-Inhalt"]
+  P404["404.html\nFehlerseite"]
 
-  subgraph Site["Site-Ebene"]
-    Config["_config.yml\nSource of truth: Site-Metadaten, Theme, Kontakt-Token"]
-    Home["index.md\nSource of truth: One-Pager / Vita"]
-    Vita["vita.md\nAlternative Vita-Seite"]
-    About["about.markdown\nInfo-Seite"]
-    Readme["README.md\nDokumentation / Pflegehinweise"]
-    Robots["robots.txt\nCrawler-Block"]
-    Page404["404.html\nFehlerseite"]
+  subgraph Layout["_layouts/ + _includes/"]
+    Default["default.html\nHTML-Gerüst, Fußzeile"]
+    HomeL["home.html\nKopfbereich + Inhalt"]
+    PageL["page.html\nUnterseiten"]
+    Head["head.html\nnoindex, SEO-Tags, CSS, JS"]
+    Contact["contact-links.html\nE-Mail, vCard, LinkedIn, Teilen"]
   end
 
-  subgraph Layout["Layout- und Hook-Ebene"]
-    Includes["_includes/"]
-    Header["header.html\nHeader ohne Navigation"]
-    Head["custom-head.html\nNo-Index Meta + Script"]
-    Graph["FILE_GRAPH.md\nSchnelle Repo-Orientierung"]
+  subgraph Assets["assets/"]
+    Css["css/site.css\nStyling, Dark Mode, Druck"]
+    Js["js/contact.js\nE-Mail, vCard, Teilen"]
   end
 
-  subgraph Behavior["Verhalten / Interaktion"]
-    Js["assets/js/mailto-obfuscation.js\nTYPO3-artige Mailto-Entschluesselung"]
-    Share["index.md\nWeb Share API"]
-    Contact["index.md\nObfuskierter Kontaktlink"]
-  end
+  Workflow[".github/workflows/static.yml\nBuild + Deploy auf GitHub Pages"]
+  Robots["robots.txt\nAllow: / (nötig, damit noindex gelesen wird)"]
 
-  subgraph Ops["Automation / Pflege"]
-    Workflow[".github/workflows/static.yml\nStatic-Site-Workflow"]
-    Agents["AGENTS.md\nWorkflow-Regeln fuer Aenderungen"]
-    Posts["_posts/\nOptionale Blogbeitraege"]
-  end
-
-  Root -->|konfiguriert| Config
-  Root -->|stellt bereit| Home
-  Root -->|stellt bereit| Vita
-  Root -->|stellt bereit| About
-  Root -->|dokumentiert| Readme
-  Root -->|blockiert| Robots
-  Root -->|liefert| Page404
-
-  Config -->|steuert| Home
-  Config -->|steuert| Head
-  Config -->|steuert| Js
+  Home -->|layout| HomeL
+  P404 -->|layout| PageL
+  HomeL --> Default
+  PageL --> Default
+  Default --> Head
+  HomeL --> Contact
+  Home -->|include| Contact
+  Head --> Css
+  Head --> Js
+  Config -->|steuert| HomeL
   Config -->|steuert| Contact
-
-  Includes -->|enthaelt| Header
-  Includes -->|enthaelt| Head
-  Graph -->|beschreibt| Root
-  Graph -->|ordnet ein| Config
-  Graph -->|ordnet ein| Home
-  Graph -->|ordnet ein| Js
-
-  Head -->|laedt| Js
-  Head -->|setzt| Robots
-  Header -->|entfernt| Workflow
-
-  Home -->|nutzt| Js
-  Home -->|nutzt| Share
-  Home -->|enthaelt| Contact
-  Home -->|verweist auf| Vita
-
-  Agents -->|regelt| Workflow
-  Workflow -->|deployt| Root
-  Posts -->|optional| Home
+  Workflow -->|baut| Default
 ```
 
-## So liest man den Graphen
+## Typische Änderungen
 
-- Knoten mit `Source of truth` sind die primären Stellen fuer Aenderungen.
-- Pfeile mit Verben zeigen die Beziehung, zum Beispiel `steuert`, `laedt`, `nutzt` oder `regelt`.
-- Wenn du etwas aendern willst, startest du bei der Datei mit der hoechsten fachlichen Verantwortung.
-
-## Typische Aenderungsgruppen
-
-- Inhalt der Vita: [index.md](index.md) und bei Bedarf [vita.md](vita.md)
-- Kontaktverhalten: [_config.yml](_config.yml), [index.md](index.md) und [assets/js/mailto-obfuscation.js](assets/js/mailto-obfuscation.js)
-- Kopfbereich und Suchmaschinenverhalten: [_includes/custom-head.html](_includes/custom-head.html) und [robots.txt](robots.txt)
-- Arbeitsregeln und Orientierung: [AGENTS.md](AGENTS.md) und [FILE_GRAPH.md](FILE_GRAPH.md)
+- Vita-Inhalt: `index.md`
+- Name, Rolle, Ort, Kurztext, Links: `_config.yml`
+- Kontakt-Buttons: `_includes/contact-links.html` und `assets/js/contact.js`
+- Aussehen: nur `assets/css/site.css`
+- Neue Seite: Markdown-Datei im Root, Layout `page` greift automatisch
