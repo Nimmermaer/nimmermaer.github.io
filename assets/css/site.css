@@ -243,9 +243,6 @@ hr {
 .resume-sidebar li { margin-bottom: 0.15rem; }
 .resume-sidebar li strong { color: var(--text); font-weight: 500; }
 
-/* Kontaktbereich am Seitenende */
-#kontakt .actions { margin-top: 0; }
-
 /* Fußzeile ----------------------------------------------------------------- */
 
 .site-footer {
@@ -296,8 +293,6 @@ hr {
   .actions,
   .skip,
   .site-footer,
-  #kontakt,
-  #netzwerke--kontakt,
   hr { display: none !important; }
 
   .hero { padding: 0 0 1rem; }

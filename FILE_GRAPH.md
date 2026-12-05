@@ -30,7 +30,6 @@ flowchart TB
   PageL --> Default
   Default --> Head
   HomeL --> Contact
-  Home -->|include| Contact
   Head --> Css
   Head --> Js
   Config -->|steuert| HomeL

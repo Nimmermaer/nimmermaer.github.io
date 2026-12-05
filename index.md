@@ -96,11 +96,3 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 </div>
 
 </div>
-
----
-
-## Netzwerke & Kontakt
-
-<div id="kontakt">
-{% include contact-links.html share=true %}
-</div>
