@@ -99,11 +99,15 @@
   }
 
   function openEmail(el) {
-    // Beim ersten Klick Adresse sichtbar machen und Mailprogramm öffnen
+    // Button durch einen echten mailto-Link mit sichtbarer Adresse ersetzen, dann Mailprogramm öffnen
     var address = email();
-    el.href = "mailto:" + address;
-    el.textContent = address;
-    window.location.href = el.href;
+    var link = document.createElement("a");
+    link.className = el.className;
+    link.href = "mailto:" + address;
+    link.textContent = address;
+    el.replaceWith(link);
+    link.focus();
+    window.location.href = link.href;
   }
 
   function saveVcard() {
@@ -117,6 +121,14 @@
     vcard: saveVcard,
     share: share
   };
+
+  // Progressive Enhancement: Aktionen erst zeigen, wenn dieses Skript läuft
+  document.querySelectorAll("[data-action]").forEach(function (el) {
+    var item = el.closest("li");
+    if (item) {
+      item.hidden = false;
+    }
+  });
 
   document.addEventListener("click", function (event) {
     var el = event.target.closest("[data-action]");

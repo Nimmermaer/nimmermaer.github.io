@@ -1,7 +1,8 @@
 {% include contact-data.html %}
+{%- comment -%} Aktionen mit hidden brauchen JavaScript und werden von contact.js eingeblendet. {%- endcomment -%}
 <ul class="actions">
-  <li><a href="#inhalt" class="button button--primary" data-action="email" rel="nofollow">E-Mail</a></li>
-  <li><button type="button" class="button" data-action="vcard">Kontakt speichern</button></li>
+  <li hidden><button type="button" class="button button--primary" data-action="email">E-Mail</button></li>
+  <li hidden><button type="button" class="button" data-action="vcard">Kontakt speichern</button></li>
   <li><a href="{{ site.linkedin_url }}" class="button" rel="noopener noreferrer">LinkedIn</a></li>
-  <li><button type="button" class="button" data-action="share">Seite teilen</button></li>
+  <li hidden><button type="button" class="button" data-action="share">Seite teilen</button></li>
 </ul>
