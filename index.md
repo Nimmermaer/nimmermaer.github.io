@@ -1,16 +1,6 @@
 ---
-layout: page
+layout: home
 title: Michael Blunck – Web Developer & Fachinformatiker
----
-
-{{ site.bio }}
-
-📍 {{ site.location }} · 💻 [github.com/{{ site.github_username }}](https://github.com/{{ site.github_username }})
-
-<p>
-	<a href="#kontakt">Kontakt anzeigen</a>
-</p>
-
 ---
 
 ## Kurzprofil
@@ -111,43 +101,6 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 
 ## Netzwerke & Kontakt
 
-<p>
-	<a href="https://www.linkedin.com/in/michael-blunck-06843079/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-	· <button id="share-page" type="button">Seite teilen</button>
-</p>
-
-<div id="kontakt" markdown="1">
-
-<p><a href="#kontakt" data-mailto-token="{{ site.contact_email_token }}" data-mailto-vector="{{ site.contact_email_vector }}" rel="nofollow noopener noreferrer">E-Mail anzeigen</a></p>
-
+<div id="kontakt">
+{% include contact-links.html share=true %}
 </div>
-
-<script>
-	(function () {
-		var shareButton = document.getElementById("share-page");
-		if (!shareButton) {
-			return;
-		}
-
-		shareButton.addEventListener("click", async function () {
-			var shareData = {
-				title: document.title,
-				text: "Vita und Kontakt von Michael Blunck",
-				url: window.location.href
-			};
-
-			if (navigator.share) {
-				try {
-					await navigator.share(shareData);
-				} catch (error) {
-					if (error && error.name !== "AbortError") {
-						window.prompt("Link kopieren:", window.location.href);
-					}
-				}
-				return;
-			}
-
-			window.prompt("Link kopieren:", window.location.href);
-		});
-	})();
-</script>
