@@ -91,11 +91,10 @@
       navigator.share(data).catch(function () {});
       return;
     }
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(data.url).then(function () {
-        flash(el, "Link kopiert");
-      });
-    }
+    navigator.clipboard.writeText(data.url).then(
+      function () { flash(el, "Link kopiert"); },
+      function () { flash(el, "Kopieren nicht möglich"); }
+    );
   }
 
   function openEmail(el) {
@@ -122,10 +121,16 @@
     share: share
   };
 
+  // Was der Browser nicht kann, wird nicht angezeigt
+  var supported = {
+    share: function () { return Boolean(navigator.share || navigator.clipboard); }
+  };
+
   // Progressive Enhancement: Aktionen erst zeigen, wenn dieses Skript läuft
   document.querySelectorAll("[data-action]").forEach(function (el) {
     var item = el.closest("li");
-    if (item) {
+    var check = supported[el.dataset.action];
+    if (item && (!check || check())) {
       item.hidden = false;
     }
   });
