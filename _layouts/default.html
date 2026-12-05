@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'de' }}">
+{%- include head.html -%}
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  {{ content }}
+  <footer class="site-footer">
+    <div class="container">
+      <span>© {{ 'now' | date: '%Y' }} {{ site.author }}</span>
+      <span><a href="https://github.com/{{ site.github_username }}" rel="noopener noreferrer">GitHub</a></span>
+    </div>
+  </footer>
+</body>
+</html>

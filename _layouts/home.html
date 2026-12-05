@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<header class="hero">
+  <div class="container">
+    <h1 class="hero__name">{{ site.author }}</h1>
+    <p class="hero__role">{{ site.tagline }}</p>
+    <p class="hero__meta">{{ site.location }}</p>
+    <p class="hero__bio">{{ site.bio }}</p>
+    {% include contact-links.html %}
+  </div>
+</header>
+
+<main id="inhalt" class="container content">
+  {{ content }}
+</main>

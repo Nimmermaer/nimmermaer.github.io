@@ -1,0 +1,8 @@
+<ul class="actions">
+  <li><a href="#kontakt" class="button button--primary" data-mailto-token="{{ site.contact_email_token }}" data-mailto-vector="{{ site.contact_email_vector }}" rel="nofollow">E-Mail</a></li>
+  <li><button type="button" class="button" data-vcard data-name="{{ site.author }}" data-title="{{ site.tagline }}" data-url="{{ site.url }}{{ site.baseurl }}/" data-linkedin="{{ site.linkedin_url }}" data-mailto-token="{{ site.contact_email_token }}" data-mailto-vector="{{ site.contact_email_vector }}">Kontakt speichern</button></li>
+  <li><a href="{{ site.linkedin_url }}" class="button" rel="noopener noreferrer">LinkedIn</a></li>
+  {%- if include.share %}
+  <li><button type="button" class="button" data-share>Seite teilen</button></li>
+  {%- endif %}
+</ul>
