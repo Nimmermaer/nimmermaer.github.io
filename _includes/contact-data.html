@@ -1,6 +1,8 @@
 <script type="application/json" id="contact-data">
 {
   "name": {{ site.author | jsonify }},
+  "givenName": {{ site.given_name | jsonify }},
+  "familyName": {{ site.family_name | jsonify }},
   "title": {{ site.tagline | jsonify }},
   "url": {{ site.url | append: site.baseurl | append: '/' | jsonify }},
   "linkedin": {{ site.linkedin_url | jsonify }},

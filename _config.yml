@@ -10,6 +10,8 @@ url: "https://nimmermaer.github.io"
 
 # Person
 author: Michael Blunck
+given_name: Michael
+family_name: Blunck
 tagline: "Web Developer & Fachinformatiker"
 location: "Köln, Deutschland"
 bio: "Leidenschaftlicher Entwickler mit Fokus auf cleanen Code, moderne Webstandards und performante Architekturen."

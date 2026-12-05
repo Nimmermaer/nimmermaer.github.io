@@ -50,15 +50,11 @@
   }
 
   function buildVcard() {
-    var name = contact.name || "";
-    var parts = name.split(" ");
-    var family = parts.length > 1 ? parts.pop() : "";
-    var given = parts.join(" ");
     var lines = [
       "BEGIN:VCARD",
       "VERSION:3.0",
-      "N:" + vcardEscape(family) + ";" + vcardEscape(given) + ";;;",
-      "FN:" + vcardEscape(name),
+      "N:" + vcardEscape(contact.familyName) + ";" + vcardEscape(contact.givenName) + ";;;",
+      "FN:" + vcardEscape(contact.name),
       "TITLE:" + vcardEscape(contact.title),
       "EMAIL;TYPE=INTERNET:" + email(),
       "URL:" + contact.url
