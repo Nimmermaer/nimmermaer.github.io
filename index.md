@@ -5,7 +5,7 @@ title: Michael Blunck – TYPO3-Entwickler, Fachinformatiker
 
 ## Kurzprofil
 
-Seit 2014 entwickle ich TYPO3-Projekte, von der Neukonzeption bis zum Upgrade über mehrere LTS-Versionen. Grundlage ist meine Ausbildung zum Fachinformatiker für Anwendungsentwicklung. Seit KI-Werkzeuge einen großen Teil des Codes schreiben, zählt für mich vor allem, was darum herum passiert: Wissen im Team verteilen, gemeinsam entscheiden und zuhören, bei Kunden wie intern. Als Teamleiter habe ich bis zu sechs Personen geführt. Wissen gebe ich weiter in Code-Dokumentation, internen Formaten und seit 2019 in Vorträgen auf Konferenzen, Barcamps und Usergroups. KI-Werkzeuge setze ich produktiv ein und achte dabei darauf, wo die Daten bleiben.
+Seit 2014 entwickle ich TYPO3-Projekte, von der Neukonzeption bis zum Upgrade über mehrere LTS-Versionen. Grundlage ist meine Ausbildung zum Fachinformatiker für Anwendungsentwicklung. Seit KI-Werkzeuge einen großen Teil des Codes schreiben, reicht reines Codeschreiben nicht mehr: Starke Produkte und maßgeschneiderte Lösungen entstehen durch aktive Wissensvermittlung, Teamarbeit und eine zugewandte Zusammenarbeit mit Kunden und Teammitgliedern. Als Teamleiter habe ich bis zu sechs Personen geführt. Wissen gebe ich weiter in Code-Dokumentation, internen Formaten und seit 2019 in Vorträgen auf Konferenzen, Barcamps und Usergroups. KI-Werkzeuge setze ich produktiv ein und achte dabei darauf, wo die Daten bleiben.
 
 <div class="resume-layout" markdown="1">
 
