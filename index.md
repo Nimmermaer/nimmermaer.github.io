@@ -74,7 +74,7 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 
 ### Teamleiter Programmierung
 **IW Medien GmbH, Köln** | *Januar 2020 – April 2023*
-- **Führung:** Fachliche und disziplinarische Leitung des Entwickler-Teams inklusive Code-Reviews, Mentoring und Unterstützung im Recruiting-Prozess.
+- **Führung:** Fachliche und disziplinarische Leitung des Entwickler-Teams (bis zu sechs Personen) inklusive Code-Reviews, Mentoring und Unterstützung im Recruiting-Prozess.
 - **Technisches Consulting:** Technische Beratung bei Relaunches (z. B. iwkoeln.de), Neuentwicklungen und Kunden-Pitches (Anforderungsanalyse, Machbarkeitsstudien).
 - **Qualitätssicherung:** Initiale Einführung automatisierter Acceptance-Tests (Codeception) sowie Integration in bestehende Deployment-Pipelines.
 - **Systemarchitektur:** Technologiewechsel in der Suchinfrastruktur (Migration von ke_search zu Apache Solr via EXT:solr).
