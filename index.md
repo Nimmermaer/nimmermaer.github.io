@@ -5,7 +5,7 @@ title: Michael Blunck – TYPO3-Entwickler, Fachinformatiker
 
 ## Kurzprofil
 
-Seit 2014 entwickle ich TYPO3-Projekte, von der Neukonzeption bis zum Upgrade über mehrere LTS-Versionen. Grundlage ist meine Ausbildung zum Fachinformatiker für Anwendungsentwicklung. Seit KI-Werkzeuge einen großen Teil des Codes schreiben, reicht reines Codeschreiben nicht mehr. Generierten Code zu beurteilen, also Architektur, Sicherheit und Wartbarkeit, verlangt fundiertes Fachwissen. Starke Produkte und maßgeschneiderte Lösungen entstehen, wenn dieses Wissen durch aktive Wissensvermittlung, Teamarbeit und eine zugewandte Zusammenarbeit mit Kunden und Teammitgliedern geteilt wird. Als Teamleiter habe ich bis zu sechs Personen geführt. Wissen gebe ich weiter in Code-Dokumentation, internen Formaten und seit 2019 in Vorträgen auf Konferenzen, Barcamps und Usergroups. KI-Werkzeuge setze ich produktiv ein und achte dabei darauf, wo die Daten bleiben.
+Seit 2014 entwickle ich TYPO3-Projekte, von der Neukonzeption bis zum Upgrade über mehrere LTS-Versionen. Grundlage ist meine Ausbildung zum Fachinformatiker für Anwendungsentwicklung. Seit KI-Werkzeuge einen großen Teil des Codes schreiben, reicht reines Codeschreiben nicht mehr. Generierten Code zu beurteilen, also Architektur, Sicherheit und Wartbarkeit, verlangt fundiertes Fachwissen. Starke Produkte und maßgeschneiderte Lösungen entstehen, wenn dieses Wissen durch aktive Wissensvermittlung, Teamarbeit und eine zugewandte Zusammenarbeit mit Kunden und Teammitgliedern geteilt wird. Als Teamleiter habe ich bis zu sechs Personen geführt. Wissen gebe ich weiter in Code-Dokumentation, internen Entwicklersprechstunden und seit 2019 in Vorträgen auf Konferenzen, Barcamps und Usergroups. KI-Werkzeuge setze ich produktiv ein und achte dabei darauf, wo die Daten bleiben.
 
 <div class="resume-layout" markdown="1">
 
@@ -61,7 +61,7 @@ Seit 2014 entwickle ich TYPO3-Projekte, von der Neukonzeption bis zum Upgrade ü
 **Schaffrath Digital** | *Oktober 2025 – Heute*
 - **Greenfield-Projekte:** Eigenverantwortliche architektonische Konzeption und Implementierung von TYPO3-Neuprojekten. Fokus auf hochperformante Datenhaltung und Editorial UX.
 - **Agentic Workflows:** Produktive Integration von KI-gestützten Entwicklungsprozessen (GitHub Copilot, lokale LLMs/Ollama) sowie Entwicklung eigener Model Context Protocol (MCP) Server.
-- **Wissensmanagement:** Architektonische Beratung und proaktive inhaltliche Ausgestaltung etablierter interner Formate (Barcamps, Entwicklersprechstunden). Systematischer Wissenstransfer durch die Konzeption und Durchführung regelmäßiger Fachvorträge und Sessions zu aktuellen Technologietrends und architektonischen Best Practices aus laufenden Projekten.
+- **Wissensmanagement:** Regelmäßige Beiträge in internen Entwicklersprechstunden mit Codebeispielen aus laufenden Projekten, als Fehleranalyse ebenso wie als „Learn Today“. Mitgestaltung interner Barcamps sowie Fachvorträge zu aktuellen Technologien und Architekturfragen.
 - **DevEx & Automatisierung:** Automatisierung reproduzierbarer DDEV-Umgebungen (inkl. Bootstrapping von .env, auth.json, Cache-Warmup, Vite-Integration) zur Reduktion von Rüstzeiten.
 - **Auditing:** Strukturelle Evaluierung von Web-Applikationen mittels spezialisierter Tools für Security (sqlmap), Technical SEO (Screaming Frog) und Accessibility (Axe).
 
