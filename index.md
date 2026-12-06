@@ -100,7 +100,16 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 
 ## Vorträge & Sessions
 
-- **Build a cozy home for your editors** – TYPO3 Developer Days, Karlsruhe, 2022 ([Video](https://www.youtube.com/watch?v=v9O3uXxSwv0&t=925s))
+**Vortragsreihe „Build a cozy home for your editors“**
+
+Über mehrere Jahre auf TYPO3-Camps gehalten und jeweils auf das aktuelle LTS-Release aktualisiert. Begleitende Extension mit Beispielen: [cozy_backend](https://github.com/Nimmermaer/cozy_backend)
+
+- TYPO3 Developer Days, Karlsruhe, 2022 ([Video](https://www.youtube.com/watch?v=v9O3uXxSwv0&t=925s))
+- TYPO3Camp RheinRuhr, 2022 – als „TYPO3 Housekeeping“
+- TYPO3camp Mitteldeutschland, Dresden, 2023 – als „Übersichtliches Backend für Redakteure“
+
+**Weitere Sessions**
+
 - **Code-Dokumentation** – TYPO3camp Mitteldeutschland, Dresden, 2022
 
 </div>
