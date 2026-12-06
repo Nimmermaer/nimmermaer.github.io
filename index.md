@@ -111,6 +111,8 @@ Erstmals 2019 gehalten, danach auf Konferenzen und Camps jeweils auf das aktuell
 
 **Weitere Sessions**
 
+- **Der Bus-Faktor: Resilienz in der Softwareentwicklung** – TYPO3 Usergroup RheinRuhr, Köln, 2026. Wie stark Projekte vom Wissen einzelner Personen abhängen und wie sich das messen lässt.
+- **TYPO3 Site Sets: Dateibasierte, typisierte und kombinierbare Site-Konfiguration** – TYPO3 Usergroup RheinRuhr, Köln, 2026
 - **Anthropic sagt nein, was nun?** – KI-Denkraum, Online-Barcamp, 2026. Warum wir uns über lokale KI-Modelle Gedanken machen müssen. ([Video](https://www.youtube.com/watch?v=gLXAgzYSTMc), [Rückblick](https://marc-widmann.de/ki-denkraum-2026-rueckblick))
 - **Code-Dokumentation** – TYPO3camp Mitteldeutschland, Dresden, 2022 ([Video](https://www.youtube.com/watch?v=nzxTPAMFssA&t=9935s))
 
