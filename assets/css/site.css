@@ -257,6 +257,8 @@ hr {
 }
 
 .resume-main h2 + h3 { margin-top: 0; }
+.resume-main h2:not(:first-child) { margin-top: calc(var(--space) * 2.5); }
+.resume-main h2 + ul li { margin-bottom: 0.6rem; }
 
 /* Zeile "**Firma** | *Zeitraum*" direkt unter der Position */
 .resume-main h3 + p {

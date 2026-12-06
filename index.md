@@ -98,6 +98,11 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 **Kinderhof am Bichl & AWO Kinderhort Moorrüben** | *September 2002 – September 2010*
 - Gruppenleiter und stellvertretender Leiter. Medienpädagogische Arbeit mit Linux-Distributionen zur Vermittlung technischen Verständnisses.
 
+## Vorträge & Sessions
+
+- **Build a cozy home for your editors** – TYPO3 Developer Days, Karlsruhe, 2022 ([Video](https://www.youtube.com/watch?v=v9O3uXxSwv0&t=925s))
+- **Code-Dokumentation** – TYPO3camp Mitteldeutschland, Dresden, 2022
+
 </div>
 
 </div>
