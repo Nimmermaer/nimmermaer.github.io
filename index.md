@@ -45,7 +45,7 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 
 - **TYPO3 CMS Certified Developer**
 - **TYPO3 CMS Certified Integrator**
-- **Fachinformatiker** (IHK)
+- **Fachinformatiker für Anwendungsentwicklung** (IHK)
 - **Staatlich geprüfter Erzieher**
 - **Staatl. geprüfter Kinderpfleger**
 
@@ -86,6 +86,9 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 - **Requirements Engineering:** Direkte Kundenbetreuung und Übersetzung spezifischer fachlicher Anforderungen der Kunden in maßgeschneiderte, technische Lösungen.
 - **Multi-CMS:** Feature-Entwicklung und Wartung in heterogenen Systemlandschaften (Symfony, Contao, WordPress).
 - **Enterprise Consulting (Secondment):** Arbeitnehmerüberlassung zur Unterstützung komplexer Enterprise-Projekte bei der Iw Medien GmbH.
+
+### Fachinformatiker für Anwendungsentwicklung
+**Ausbildung, IHK-Abschluss** | *2012 – 2014*
 
 ### E-Commerce-Betreuung
 **Aba-Angelshop, Laufen / Obb.** | *August 2010 – August 2012*
