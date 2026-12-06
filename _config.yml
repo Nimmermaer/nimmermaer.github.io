@@ -3,8 +3,8 @@
 title: Michael Blunck
 lang: de
 description: >-
-  Portfolio von Michael Blunck – Web Developer & Fachinformatiker.
-  Fokus auf cleanen Code, moderne Webstandards und performante Architekturen.
+  Michael Blunck – TYPO3-Entwickler, Fachinformatiker und Speaker.
+  Fundiertes Handwerk, geteiltes Wissen.
 baseurl: ""
 url: "https://nimmermaer.github.io"
 
@@ -12,9 +12,9 @@ url: "https://nimmermaer.github.io"
 author: Michael Blunck
 given_name: Michael
 family_name: Blunck
-tagline: "Web Developer & Fachinformatiker"
+tagline: "TYPO3-Entwickler · Fachinformatiker · Speaker"
 location: "Köln, Deutschland"
-bio: "Leidenschaftlicher Entwickler mit Fokus auf cleanen Code, moderne Webstandards und performante Architekturen."
+bio: "Fundiertes Handwerk, geteiltes Wissen: Ich entwickle TYPO3-Systeme und erkläre auf Barcamps, wie man sie beherrschbar hält."
 github_username: nimmermaer
 linkedin_url: "https://www.linkedin.com/in/michael-blunck-06843079/"
 

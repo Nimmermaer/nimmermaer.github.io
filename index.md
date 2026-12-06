@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Michael Blunck – Web Developer & Fachinformatiker
+title: Michael Blunck – TYPO3-Entwickler, Fachinformatiker, Speaker
 ---
 
 ## Kurzprofil
