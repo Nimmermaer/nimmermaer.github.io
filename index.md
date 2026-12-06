@@ -67,7 +67,7 @@ Senior Webentwickler und TYPO3-Experte mit über 10 Jahren Erfahrung in der Konz
 
 ### TYPO3 Webentwickler
 **Webicorns GmbH, Köln** | *April 2023 – Oktober 2025*
-- **Systemmigrationen:** Durchführung von TYPO3-Major-Upgrades (v6.4, v8.5, v11.5 auf v13), Ablösung von TemplaVoila und Konsolidierung fragmentierter Extension-Architekturen.
+- **Systemmigrationen:** Durchführung von TYPO3-Major-Upgrades (v6.2, v8.7, v11.5 auf v13), Ablösung von TemplaVoila und Konsolidierung fragmentierter Extension-Architekturen.
 - **Architektur-Modernisierung:** Überführung veralteter Konfigurationen auf Core-Konzepte (Migration von TypoScript zu SiteSets, Hooks zu EventListenern, Formhandler zu EXT:form).
 - **Automatisierte Transformation:** Einsatz von AST-basierten Refactoring-Tools (Rector, Fractor) und statischer Code-Analyse (PHP_CodeSniffer) für standardisierte Upgrades.
 - **Build-Management & Deployment:** Modernisierung der Asset-Pipelines (Vite) und Implementierung von Zero-Downtime-Deployments in heterogenen Hosting-Infrastrukturen (IIS, Linux, Managed Hosting).
