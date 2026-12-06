@@ -1,11 +1,11 @@
 ---
 layout: home
-title: Michael Blunck – TYPO3-Entwickler, Fachinformatiker, Speaker
+title: Michael Blunck – TYPO3-Entwickler, Fachinformatiker
 ---
 
 ## Kurzprofil
 
-Wissen zu vermitteln begleitet mich länger als das Programmieren: erst als Erzieher, heute in Vorträgen auf TYPO3-Konferenzen, Barcamps und Usergroups. Dazwischen liegen eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung und seit 2014 TYPO3-Projekte von der Neukonzeption bis zum Upgrade über mehrere LTS-Versionen. Als Teamleiter habe ich bis zu sechs Personen geführt. Gute Lösungen beginnen für mich mit Zuhören, bei Kunden wie im Team. KI-Werkzeuge setze ich produktiv ein und achte dabei darauf, wo die Daten bleiben.
+Seit 2014 entwickle ich TYPO3-Projekte, von der Neukonzeption bis zum Upgrade über mehrere LTS-Versionen. Grundlage ist meine Ausbildung zum Fachinformatiker für Anwendungsentwicklung. Seit KI-Werkzeuge einen großen Teil des Codes schreiben, zählt für mich vor allem, was darum herum passiert: Wissen im Team verteilen, gemeinsam entscheiden und zuhören, bei Kunden wie intern. Als Teamleiter habe ich bis zu sechs Personen geführt. Wissen gebe ich weiter in Code-Dokumentation, internen Formaten und seit 2019 in Vorträgen auf Konferenzen, Barcamps und Usergroups. KI-Werkzeuge setze ich produktiv ein und achte dabei darauf, wo die Daten bleiben.
 
 <div class="resume-layout" markdown="1">
 

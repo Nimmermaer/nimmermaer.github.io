@@ -3,7 +3,7 @@
 title: Michael Blunck
 lang: de
 description: >-
-  Michael Blunck – TYPO3-Entwickler, Fachinformatiker und Speaker.
+  Michael Blunck – TYPO3-Entwickler und Fachinformatiker für Anwendungsentwicklung.
   Fundiertes Handwerk, geteiltes Wissen.
 baseurl: ""
 url: "https://nimmermaer.github.io"
@@ -12,9 +12,9 @@ url: "https://nimmermaer.github.io"
 author: Michael Blunck
 given_name: Michael
 family_name: Blunck
-tagline: "TYPO3-Entwickler · Fachinformatiker · Speaker"
+tagline: "TYPO3-Entwickler · Fachinformatiker für Anwendungsentwicklung"
 location: "Köln, Deutschland"
-bio: "Fundiertes Handwerk, geteiltes Wissen: Ich entwickle TYPO3-Systeme und erkläre auf Barcamps, wie man sie beherrschbar hält."
+bio: "Ich baue TYPO3-Systeme auf solidem Fundament und sorge dafür, dass das Wissen darüber nicht an einer Person hängt."
 github_username: nimmermaer
 linkedin_url: "https://www.linkedin.com/in/michael-blunck-06843079/"
 
