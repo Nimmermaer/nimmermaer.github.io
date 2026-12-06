@@ -111,6 +111,7 @@ Erstmals 2019 gehalten, danach auf Konferenzen und Camps jeweils auf das aktuell
 
 **Weitere Sessions**
 
+- **Anthropic sagt Nein** – KI Denkraum. Warum wir uns über lokale KI-Modelle Gedanken machen müssen. ([Video](https://www.youtube.com/watch?v=gLXAgzYSTMc))
 - **Code-Dokumentation** – TYPO3camp Mitteldeutschland, Dresden, 2022 ([Video](https://www.youtube.com/watch?v=nzxTPAMFssA&t=9935s))
 
 </div>
